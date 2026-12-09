@@ -15,7 +15,7 @@ First-year PhD candidate at HKUST NLP Group. He graduated from Shanghai Jiao Ton
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024–Present
   - HKUST NLP Group
-  - Supervisor: Professor Junxian He
+  - Supervisor: Professor Junxian He (who also previously advised him during undergraduate studies at SJTU)
 - **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024
   - Graduated in June 2024
   - Zhiyuan Honor Scholarship
