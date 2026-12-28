@@ -134,8 +134,8 @@ breadcrumbs: false
 read_more: disabled
 words_per_minute: 200
 
-# Exclude
-_exclude:
+# Exclude from processing
+exclude:
   - .sass-cache/
   - .jekyll-cache/
   - gemfiles/
