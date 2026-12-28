@@ -21,9 +21,16 @@ jobs:
         run: bundle exec jekyll build --baseurl /LJT-Homepage
         env:
           JEKYLL_ENV: production
-      - name: List generated pages
+      - name: Verify generated content
         run: |
           test -f _site/index.html
           test -f _site/publications/index.html
-          echo "Jekyll build succeeded"
-          find _site -maxdepth 2 -name '*.html' | sort
+          grep -q "Junteng Liu" _site/index.html
+          grep -q "jliugi@connect.ust.hk" _site/index.html
+          grep -q "SynLogic" _site/index.html
+          grep -q "SynLogic" _site/publications/index.html
+          grep -q "On the Universal Truthfulness Hyperplane Inside LLMs" _site/index.html
+          for slug in synlogic perception-bottleneck universal-truthfulness-hyperplane in-context-sharpness ceval composing-parameter-efficient-modules; do
+            test -f "_site/publication/$slug/index.html"
+          done
+          echo "Jekyll build and content checks succeeded"
